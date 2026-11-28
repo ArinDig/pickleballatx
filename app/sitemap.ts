@@ -74,7 +74,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     },
     {
       url: `${baseUrl}/events`,
-      lastModified: new Date('2026-10-24'),
+      lastModified: new Date('2026-11-28'),
       changeFrequency: 'weekly' as const,
       priority: 0.9,
     },

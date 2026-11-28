@@ -5,7 +5,7 @@ import GearPicks, { GearPick } from '@/components/GearPicks'
 
 export const metadata: Metadata = {
   title: 'Austin Pickleball Events, Tournaments & Meetups 2026 | Pickleball ATX',
-  description: 'Austin pickleball tournaments for November and December 2026, with dates, venues and entry fees, plus recurring leagues, mixers and open play. Submit your event to be listed.',
+  description: 'Austin-area pickleball tournaments for December 2026 through February 2027, with dates, venues and entry fees, plus recurring leagues, mixers and open play. Submit your event to be listed.',
   keywords: [
     'austin pickleball events 2026',
     'austin pickleball tournaments',
@@ -33,7 +33,7 @@ const TOURNAMENT_PICKS: GearPick[] = [
     name: 'Franklin X-26 Indoor Pickleballs',
     image: 'https://m.media-amazon.com/images/I/61nac98gL2L._AC_SX679_.jpg',
     label: 'Indoor events',
-    why: 'Several upcoming events, including Fall Flannel Fest at Austin Pickle Ranch, are indoors. Indoor balls play slower and softer, so practice with one beforehand.',
+    why: 'The Liveball Winter Classic at Apex and the 002 Farewell at The Picklr are both indoors. Indoor balls play slower and softer, so practice with one beforehand.',
   },
   {
     asin: 'B000HEKHBQ',
@@ -87,7 +87,7 @@ export default function EventsPage() {
               Dated tournaments for the next two months, plus leagues, mixers and open play — updated monthly
             </p>
             <p className="text-primary-100/90 text-sm mt-4">
-              Last updated: October 24, 2026 · <a href="#submit" className="underline hover:text-white">Submit your event ↓</a>
+              Last updated: November 28, 2026 · <a href="#submit" className="underline hover:text-white">Submit your event ↓</a>
             </p>
           </div>
         </section>
@@ -95,58 +95,58 @@ export default function EventsPage() {
         <section className="container-custom py-12">
           <div className="max-w-4xl mx-auto space-y-12">
 
-            {/* Upcoming Tournaments — dated, from organizer registration pages (checked Oct 23, 2026). Refresh monthly. */}
+            {/* Upcoming Tournaments — dated, from organizer registration pages (checked Nov 28, 2026). Refresh monthly. */}
             <div>
-              <h2 className="text-3xl font-bold text-gray-900 mb-2">Upcoming Tournaments: November–December 2026</h2>
-              <p className="text-gray-600 mb-6">Dates, venues and fees come from each event&apos;s registration page. Organizers change details, so confirm before you register.</p>
+              <h2 className="text-3xl font-bold text-gray-900 mb-2">Upcoming Tournaments: December 2026–February 2027</h2>
+              <p className="text-gray-600 mb-6">Dates, venues and fees come from each event&apos;s registration page. Organizers change details, so confirm before you register. We haven&apos;t found an Austin-area tournament for January yet; if you&apos;re running one, <a href="#submit" className="text-primary-600 hover:underline">send it in</a>.</p>
 
               <div className="space-y-4">
 
                 <div className="border border-gray-200 rounded-lg p-6 hover:border-primary-300 transition-colors">
-                  <span className="inline-block bg-orange-100 text-orange-800 text-xs font-semibold px-2 py-1 rounded mb-2">Nov 14–15</span>
-                  <h3 className="text-xl font-bold text-gray-900">Fall Flannel Fest 2026</h3>
-                  <p className="text-gray-600 mt-1"><strong>Saturday–Sunday, November 14–15, 2026</strong> · Austin Pickle Ranch, Austin</p>
+                  <span className="inline-block bg-green-100 text-green-800 text-xs font-semibold px-2 py-1 rounded mb-2">Dec 5</span>
+                  <h3 className="text-xl font-bold text-gray-900">Grinchball 2026 Social Mixer</h3>
+                  <p className="text-gray-600 mt-1"><strong>Saturday, December 5, 2026, 8 a.m.–2 p.m.</strong> · Tejas Pickleball Club, Georgetown</p>
                   <p className="text-gray-700 mt-3">
-                    Austin Pickle Ranch's second annual flannel-themed indoor tournament: round-robin pool play with a playoff, about two to two and a half hours of play, and medals for the top three in each division. Entry is $50–$60. Flannel encouraged, not required.
+                    The Georgetown TX Pickleball Association&apos;s holiday scramble, benefiting Blue Santa of Georgetown. You register on your own: partners rotate randomly through pool play, then you get a set partner for the bracket based on how you did. Costumes encouraged, medals for the winners. Entry is $30 per person.
                   </p>
                   <p className="mt-3">
-                    <a href="https://app.fluidpb.com/tournaments/fall-flannel-fest-2026" target="_blank" rel="noopener noreferrer" className="text-primary-600 hover:underline font-semibold">Register on Fluid PB →</a>
-                  </p>
-                </div>
-
-                <div className="border border-gray-200 rounded-lg p-6 hover:border-primary-300 transition-colors">
-                  <span className="inline-block bg-amber-100 text-amber-800 text-xs font-semibold px-2 py-1 rounded mb-2">Nov 20–21</span>
-                  <h3 className="text-xl font-bold text-gray-900">Turkey Bowl — Violet Crown Pickleball</h3>
-                  <p className="text-gray-600 mt-1"><strong>Friday–Saturday, November 20–21, 2026</strong> · RacFit, 1390 Robert S. Light Blvd, Buda</p>
-                  <p className="text-gray-700 mt-3">
-                    Violet Crown Pickleball hosts its Turkey Bowl at <Link href="/courts/racfit-buda" className="text-primary-600 hover:underline">RacFit Buda</Link>, with a significant share of proceeds going to the St. Ignatius Food Pantry. Divisions are gated by DUPR rating and skill, with a beginner division that needs no rating (or a DUPR under 2.75). Cash or sponsored prizes; not DUPR-recorded. Entry is $35–$45.
-                  </p>
-                  <p className="mt-3">
-                    <a href="https://app.fluidpb.com/tournaments/turkey-bowl-violet-crown-pickleball" target="_blank" rel="noopener noreferrer" className="text-primary-600 hover:underline font-semibold">Register on Fluid PB →</a>
-                  </p>
-                </div>
-
-                <div className="border border-gray-200 rounded-lg p-6 hover:border-primary-300 transition-colors">
-                  <span className="inline-block bg-yellow-100 text-yellow-800 text-xs font-semibold px-2 py-1 rounded mb-2">Nov 22</span>
-                  <h3 className="text-xl font-bold text-gray-900">Everything Pickleball Come &amp; Eat It Tournament</h3>
-                  <p className="text-gray-600 mt-1"><strong>Sunday, November 22, 2026</strong> · Tejas PB Club, 4701 FM 3405 Bldg 7, Georgetown</p>
-                  <p className="text-gray-700 mt-3">
-                    A one-day tournament with divisions from novice up through higher DUPR levels, plus swag bags, snacks and a paddle giveaway drawing. Entry is free for the novice to lower-intermediate division; registration closes November 20.
-                  </p>
-                  <p className="mt-3">
-                    <a href="https://app.fluidpb.com/tournaments/everything-pickleball-come-eat-it-tournament-sunday-nov-22nd-2027-tejas-pb-club-georgetown-tx" target="_blank" rel="noopener noreferrer" className="text-primary-600 hover:underline font-semibold">Register on Fluid PB →</a>
+                    <a href="https://app.fluidpb.com/tournaments/grinchball-2026-social-mixer" target="_blank" rel="noopener noreferrer" className="text-primary-600 hover:underline font-semibold">Register on Fluid PB →</a>
                   </p>
                 </div>
 
                 <div className="border border-gray-200 rounded-lg p-6 hover:border-primary-300 transition-colors">
                   <span className="inline-block bg-blue-100 text-blue-800 text-xs font-semibold px-2 py-1 rounded mb-2">Dec 11–13</span>
                   <h3 className="text-xl font-bold text-gray-900">Liveball Austin Winter Classic</h3>
-                  <p className="text-gray-600 mt-1"><strong>Friday–Sunday, December 11–13, 2026</strong> · Austin (venue to be announced)</p>
+                  <p className="text-gray-600 mt-1"><strong>Friday–Sunday, December 11–13, 2026</strong> · <Link href="/courts/apex-pickleball-clubs-cedar-park" className="hover:underline">Apex Pickleball Clubs, Cedar Park</Link></p>
                   <p className="text-gray-700 mt-3">
-                    A three-day winter event from Liveball. The organizer has listed the dates but not the venue yet. Registration opens October 26 and is listed as free.
+                    Three days of indoor play: mixed doubles 40+ on Friday, men&apos;s and women&apos;s doubles on Saturday, and mixed doubles plus singles on Sunday. Lunch is included. Winners in the 3.0–3.75 divisions get Apex open play or court time; higher divisions can unlock cash prizes if enough teams sign up. Entry is about $70–$85 per division, and the late-registration price applies from November 29.
                   </p>
                   <p className="mt-3">
-                    <a href="https://app.fluidpb.com/tournaments/liveball-austin-winter-classic" target="_blank" rel="noopener noreferrer" className="text-primary-600 hover:underline font-semibold">View on Fluid PB →</a>
+                    <a href="https://app.fluidpb.com/tournaments/liveball-austin-winter-classic" target="_blank" rel="noopener noreferrer" className="text-primary-600 hover:underline font-semibold">Register on Fluid PB →</a>
+                  </p>
+                </div>
+
+                <div className="border border-gray-200 rounded-lg p-6 hover:border-primary-300 transition-colors">
+                  <span className="inline-block bg-amber-100 text-amber-800 text-xs font-semibold px-2 py-1 rounded mb-2">Dec 12–13</span>
+                  <h3 className="text-xl font-bold text-gray-900">RacFit Winter Showdown</h3>
+                  <p className="text-gray-600 mt-1"><strong>Saturday–Sunday, December 12–13, 2026</strong> · <Link href="/courts/racfit-buda" className="hover:underline">RacFit, Buda</Link></p>
+                  <p className="text-gray-700 mt-3">
+                    Round-robin pool play into single-elimination playoffs, with men&apos;s and women&apos;s divisions grouped by combined team DUPR. Medals for the top three in each division. Entry is $55–$60. The bracket schedule on the registration page still shows other dates, so confirm with RacFit before you plan around it.
+                  </p>
+                  <p className="mt-3">
+                    <a href="https://app.fluidpb.com/tournaments/racfit-fall-showdown" target="_blank" rel="noopener noreferrer" className="text-primary-600 hover:underline font-semibold">Register on Fluid PB →</a>
+                  </p>
+                </div>
+
+                <div className="border border-gray-200 rounded-lg p-6 hover:border-primary-300 transition-colors">
+                  <span className="inline-block bg-purple-100 text-purple-800 text-xs font-semibold px-2 py-1 rounded mb-2">Feb 26–28</span>
+                  <h3 className="text-xl font-bold text-gray-900">002 Farewell Tournament</h3>
+                  <p className="text-gray-600 mt-1"><strong>Friday–Sunday, February 26–28, 2027</strong> · <Link href="/courts/picklr-austin-west" className="hover:underline">The Picklr Austin West, 8201 N FM 620</Link></p>
+                  <p className="text-gray-700 mt-3">
+                    The last tournament from 002, which has run Austin events since 2020. Friday is men&apos;s and women&apos;s doubles for 50+ and 60+, Saturday is men&apos;s and women&apos;s doubles for 35+ and open age, and Sunday is mixed doubles. Cash payouts in every division once enough teams register. Entry is $65 through December 31, $75 in January and $85 in February ($80–$95 for 5.0+).
+                  </p>
+                  <p className="mt-3">
+                    <a href="https://app.fluidpb.com/tournaments/002-farewell" target="_blank" rel="noopener noreferrer" className="text-primary-600 hover:underline font-semibold">Register on Fluid PB →</a>
                   </p>
                 </div>
 
