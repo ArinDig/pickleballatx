@@ -3,7 +3,7 @@ import { Metadata } from 'next'
 import { FaHome, FaSearch, FaMapMarkerAlt } from 'react-icons/fa'
 
 export const metadata: Metadata = {
-  title: 'Page Not Found - Pickleball ATX',
+  title: 'Page Not Found',
   description: 'The page you are looking for could not be found.',
   robots: {
     index: false,

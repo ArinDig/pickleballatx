@@ -4,7 +4,7 @@ import CourtsMap from '@/components/CourtsMap'
 import { FaMapMarkerAlt, FaInfoCircle } from 'react-icons/fa'
 
 export const metadata: Metadata = {
-  title: 'Pickleball Court Map | All Courts in Austin, TX | Pickleball ATX',
+  title: 'Pickleball Court Map | All Courts in Austin, TX',
   description: 'Interactive map showing all pickleball courts in Austin, Texas. Find courts near you, filter by indoor/outdoor, free/paid, and get directions.',
   openGraph: {
     title: 'Pickleball Court Map | All Courts in Austin, TX',

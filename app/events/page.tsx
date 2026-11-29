@@ -4,7 +4,7 @@ import Script from 'next/script'
 import GearPicks, { GearPick } from '@/components/GearPicks'
 
 export const metadata: Metadata = {
-  title: 'Austin Pickleball Events, Tournaments & Meetups 2026 | Pickleball ATX',
+  title: 'Austin Pickleball Tournaments & Events 2026–27',
   description: 'Austin-area pickleball tournaments for December 2026 through February 2027, with dates, venues and entry fees, plus recurring leagues, mixers and open play. Submit your event to be listed.',
   keywords: [
     'austin pickleball events 2026',

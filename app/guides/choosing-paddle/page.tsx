@@ -4,7 +4,7 @@ import Script from 'next/script'
 import { FaCheckCircle, FaInfoCircle, FaRocket } from 'react-icons/fa'
 
 export const metadata: Metadata = {
-  title: 'How to Choose a Pickleball Paddle in Austin, Texas | Pickleball ATX',
+  title: 'How to Choose a Pickleball Paddle in Austin, Texas',
   description: 'Austin-specific guide to choosing a pickleball paddle. Learn how heat, humidity, outdoor courts, and local playing conditions affect your paddle choice — plus where to demo paddles in Austin.',
   keywords: [
     'pickleball paddle guide austin',

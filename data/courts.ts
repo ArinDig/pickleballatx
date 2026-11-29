@@ -208,7 +208,7 @@ export const courts: Court[] = [
     ],
     description: 'Formerly known as The Pitch, this North Austin entertainment complex was taken over by PopStroke (the Tiger Woods-backed mini golf brand) in September 2025 — and the 3 outdoor pickleball courts are still open and bookable. The venue now centers on two 18-hole mini golf courses, sand volleyball, an ice cream parlor, and a full-service restaurant, with pickleball as one of several ways to spend an evening there.',
     amenities: ['Restaurant', 'Bar', 'Mini Golf', 'Sand Volleyball', 'Ice Cream Parlor', 'Multiple Sports Courts', 'Outdoor Seating'],
-    customTitle: 'The Pitch Pickleball Austin (Now PopStroke) — Courts, Mini Golf & More | Pickleball ATX',
+    customTitle: 'The Pitch Pickleball Austin (Now PopStroke) — Courts, Mini Golf & More',
     customDescription: "Still playing pickleball at The Pitch on Burnet Rd? It's now PopStroke — same 3 outdoor courts, new ownership, new amenities (mini golf, sand volleyball, ice cream). Updated hours, phone, and booking info here.",
     courtType: 'outdoor',
     numberOfCourts: 3,

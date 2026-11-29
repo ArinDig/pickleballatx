@@ -4,7 +4,7 @@ import ContactForm from '@/components/ContactForm'
 import { FaEnvelope, FaInfoCircle, FaMapMarkerAlt, FaExclamationTriangle } from 'react-icons/fa'
 
 export const metadata: Metadata = {
-  title: 'Contact Us - Pickleball ATX',
+  title: 'Contact Us',
   description:
     'Get in touch with Pickleball ATX. Report a court that has changed, submit a court we are missing, or ask about pickleball in the Austin area.',
   alternates: {
