@@ -144,14 +144,6 @@ export default function RootLayout({
           src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1749871118217579"
           crossOrigin="anonymous"
         />
-        {/*
-          AvantLink affiliate application site-ownership check (application 1698273), added 12 Dec 2026.
-          Remove once AvantLink confirms ownership; it is only needed for verification.
-        */}
-        <script
-          type="text/javascript"
-          src="http://classic.avantlink.com/affiliate_app_confirm.php?mode=js&authResponse=b269f80d59f463bbfeb535fa6b2d90bcad56d97d"
-        />
         <Script
           id="schema-org"
           type="application/ld+json"
@@ -201,6 +193,19 @@ export default function RootLayout({
           {children}
         </main>
         <Footer />
+        {/*
+          AvantLink affiliate application site-ownership check (application 1698273), added 12 Dec 2026.
+          Emitted as raw HTML so the "&" in the URL stays literal (React writes it as &amp;, which AvantLink's check rejected).
+          Remove once AvantLink confirms ownership; it is only needed for verification.
+        */}
+        <div
+          hidden
+          suppressHydrationWarning
+          dangerouslySetInnerHTML={{
+            __html:
+              '<script type="text/javascript" src="http://classic.avantlink.com/affiliate_app_confirm.php?mode=js&authResponse=b269f80d59f463bbfeb535fa6b2d90bcad56d97d"></script>',
+          }}
+        />
       </body>
     </html>
   )
