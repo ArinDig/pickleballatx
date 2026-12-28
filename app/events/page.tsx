@@ -5,7 +5,7 @@ import GearPicks, { GearPick } from '@/components/GearPicks'
 
 export const metadata: Metadata = {
   title: 'Austin Pickleball Tournaments & Events 2026–27',
-  description: 'Austin-area pickleball tournaments for December 2026 through February 2027, with dates, venues and entry fees, plus recurring leagues, mixers and open play. Submit your event to be listed.',
+  description: 'Austin-area pickleball tournaments for January and February 2027, with dates, venues and entry fees, plus recurring leagues, mixers and open play. Submit your event to be listed.',
   keywords: [
     'austin pickleball events 2026',
     'austin pickleball tournaments',
@@ -33,7 +33,7 @@ const TOURNAMENT_PICKS: GearPick[] = [
     name: 'Franklin X-26 Indoor Pickleballs',
     image: 'https://m.media-amazon.com/images/I/61nac98gL2L._AC_SX679_.jpg',
     label: 'Indoor events',
-    why: 'The Liveball Winter Classic at Apex and the 002 Farewell at The Picklr are both indoors. Indoor balls play slower and softer, so practice with one beforehand.',
+    why: 'The New Year Tourney at Pickleland and the 002 Farewell at The Picklr are both indoors. Indoor balls play slower and softer, so practice with one beforehand.',
   },
   {
     asin: 'B000HEKHBQ',
@@ -61,9 +61,10 @@ export default function EventsPage() {
           __html: JSON.stringify({
             '@context': 'https://schema.org',
             '@type': 'CollectionPage',
-            name: 'Austin Pickleball Events, Tournaments & Meetups 2026',
+            name: 'Austin Pickleball Events, Tournaments & Meetups 2027',
             description: 'Dated Austin pickleball tournaments plus recurring leagues, mixers and open play, updated monthly.',
             url: 'https://pickleballatx.org/events',
+            dateModified: '2026-12-28',
             publisher: {
               '@type': 'Organization',
               name: 'Pickleball ATX',
@@ -87,7 +88,7 @@ export default function EventsPage() {
               Dated tournaments for the next two months, plus leagues, mixers and open play — updated monthly
             </p>
             <p className="text-primary-100/90 text-sm mt-4">
-              Last updated: November 28, 2026 · <a href="#submit" className="underline hover:text-white">Submit your event ↓</a>
+              Last updated: December 28, 2026 · <a href="#submit" className="underline hover:text-white">Submit your event ↓</a>
             </p>
           </div>
         </section>
@@ -95,58 +96,94 @@ export default function EventsPage() {
         <section className="container-custom py-12">
           <div className="max-w-4xl mx-auto space-y-12">
 
-            {/* Upcoming Tournaments — dated, from organizer registration pages (checked Nov 28, 2026). Refresh monthly. */}
+            {/* Upcoming Tournaments — dated, from organizer registration pages (checked Dec 28, 2026). Refresh monthly. */}
             <div>
-              <h2 className="text-3xl font-bold text-gray-900 mb-2">Upcoming Tournaments: December 2026–February 2027</h2>
-              <p className="text-gray-600 mb-6">Dates, venues and fees come from each event&apos;s registration page. Organizers change details, so confirm before you register. We haven&apos;t found an Austin-area tournament for January yet; if you&apos;re running one, <a href="#submit" className="text-primary-600 hover:underline">send it in</a>.</p>
+              <h2 className="text-3xl font-bold text-gray-900 mb-2">Upcoming Tournaments: January–February 2027</h2>
+              <p className="text-gray-600 mb-6">Dates, venues and fees come from each event&apos;s registration page, checked December 28, 2026. Organizers change details, so confirm before you register. Running an event we missed? <a href="#submit" className="text-primary-600 hover:underline">Send it in</a>.</p>
 
               <div className="space-y-4">
 
                 <div className="border border-gray-200 rounded-lg p-6 hover:border-primary-300 transition-colors">
-                  <span className="inline-block bg-green-100 text-green-800 text-xs font-semibold px-2 py-1 rounded mb-2">Dec 5</span>
-                  <h3 className="text-xl font-bold text-gray-900">Grinchball 2026 Social Mixer</h3>
-                  <p className="text-gray-600 mt-1"><strong>Saturday, December 5, 2026, 8 a.m.–2 p.m.</strong> · Tejas Pickleball Club, Georgetown</p>
+                  <span className="inline-block bg-green-100 text-green-800 text-xs font-semibold px-2 py-1 rounded mb-2">Jan 9–10</span>
+                  <h3 className="text-xl font-bold text-gray-900">New Year Tourney</h3>
+                  <p className="text-gray-600 mt-1"><strong>Saturday–Sunday, January 9–10, 2027</strong> · <Link href="/courts/pickleland-pflugerville" className="hover:underline">Pickleland, Pflugerville</Link></p>
                   <p className="text-gray-700 mt-3">
-                    The Georgetown TX Pickleball Association&apos;s holiday scramble, benefiting Blue Santa of Georgetown. You register on your own: partners rotate randomly through pool play, then you get a set partner for the bracket based on how you did. Costumes encouraged, medals for the winners. Entry is $30 per person.
+                    Run by Liveball on Pickleland&apos;s indoor courts. Saturday is men&apos;s and women&apos;s doubles, and singles and mixed doubles are also on the schedule. The 4.0 and 4.5 doubles divisions pay cash if eight or more teams sign up. The registration page shows $50 per player for the first event and $40 for each extra one, but the flyer says prices rise to $65 after December 25, so check the total before you pay. Registration closes January 7.
                   </p>
                   <p className="mt-3">
-                    <a href="https://app.fluidpb.com/tournaments/grinchball-2026-social-mixer" target="_blank" rel="noopener noreferrer" className="text-primary-600 hover:underline font-semibold">Register on Fluid PB →</a>
+                    <a href="https://app.fluidpb.com/tournaments/new-year-tourney" target="_blank" rel="noopener noreferrer" className="text-primary-600 hover:underline font-semibold">Register on Fluid PB →</a>
                   </p>
                 </div>
 
                 <div className="border border-gray-200 rounded-lg p-6 hover:border-primary-300 transition-colors">
-                  <span className="inline-block bg-blue-100 text-blue-800 text-xs font-semibold px-2 py-1 rounded mb-2">Dec 11–13</span>
-                  <h3 className="text-xl font-bold text-gray-900">Liveball Austin Winter Classic</h3>
-                  <p className="text-gray-600 mt-1"><strong>Friday–Sunday, December 11–13, 2026</strong> · <Link href="/courts/apex-pickleball-clubs-cedar-park" className="hover:underline">Apex Pickleball Clubs, Cedar Park</Link></p>
+                  <span className="inline-block bg-blue-100 text-blue-800 text-xs font-semibold px-2 py-1 rounded mb-2">Jan 23–24</span>
+                  <h3 className="text-xl font-bold text-gray-900">APA Austin Amateur Open</h3>
+                  <p className="text-gray-600 mt-1"><strong>Saturday–Sunday, January 23–24, 2027</strong> · <Link href="/courts/austin-pickle-ranch-braker" className="hover:underline">Austin Pickle Ranch, 11000 Middle Fiskville Rd</Link></p>
                   <p className="text-gray-700 mt-3">
-                    Three days of indoor play: mixed doubles 40+ on Friday, men&apos;s and women&apos;s doubles on Saturday, and mixed doubles plus singles on Sunday. Lunch is included. Winners in the 3.0–3.75 divisions get Apex open play or court time; higher divisions can unlock cash prizes if enough teams sign up. Entry is about $70–$85 per division, and the late-registration price applies from November 29.
+                    The Amateur Pickleball Association&apos;s first Austin stop of 2027, for players rated 2.5 to 5.0, split by skill and age. Gender doubles start Saturday from 8 a.m., then singles; mixed doubles is Sunday. Every team gets at least six games of round-robin play before brackets. Entry is $85 per player, including your first event, and $35 for each extra event. Registration closes January 20. Refunds come as APA credit, not cash.
                   </p>
                   <p className="mt-3">
-                    <a href="https://app.fluidpb.com/tournaments/liveball-austin-winter-classic" target="_blank" rel="noopener noreferrer" className="text-primary-600 hover:underline font-semibold">Register on Fluid PB →</a>
+                    <a href="https://pickleballtournaments.com/tournaments/austin-amateur-open-at-austin-pickle-ranch" target="_blank" rel="noopener noreferrer" className="text-primary-600 hover:underline font-semibold">Register on PickleballTournaments.com →</a>
                   </p>
                 </div>
 
                 <div className="border border-gray-200 rounded-lg p-6 hover:border-primary-300 transition-colors">
-                  <span className="inline-block bg-amber-100 text-amber-800 text-xs font-semibold px-2 py-1 rounded mb-2">Dec 12–13</span>
-                  <h3 className="text-xl font-bold text-gray-900">RacFit Winter Showdown</h3>
-                  <p className="text-gray-600 mt-1"><strong>Saturday–Sunday, December 12–13, 2026</strong> · <Link href="/courts/racfit-buda" className="hover:underline">RacFit, Buda</Link></p>
+                  <span className="inline-block bg-amber-100 text-amber-800 text-xs font-semibold px-2 py-1 rounded mb-2">Jan 30</span>
+                  <h3 className="text-xl font-bold text-gray-900">Baseline Winter Open</h3>
+                  <p className="text-gray-600 mt-1"><strong>Saturday, January 30, 2027, from 8 a.m.</strong> · Tejas Pickleball Club, 4701 FM 3405, Georgetown</p>
                   <p className="text-gray-700 mt-3">
-                    Round-robin pool play into single-elimination playoffs, with men&apos;s and women&apos;s divisions grouped by combined team DUPR. Medals for the top three in each division. Entry is $55–$60. The bracket schedule on the registration page still shows other dates, so confirm with RacFit before you plan around it.
+                    A one-day doubles event from Baseline Pickleball: women&apos;s 3.0 and 3.5+, men&apos;s 3.5 and 4.0+, with DUPR rating caps and every score sent to DUPR. It fills fast. As of December 28, three of the four divisions were full with waitlists, and women&apos;s 3.5+ still had spots. Entry is $30 per player through December 31, then $35 until registration closes January 26.
                   </p>
                   <p className="mt-3">
-                    <a href="https://app.fluidpb.com/tournaments/racfit-fall-showdown" target="_blank" rel="noopener noreferrer" className="text-primary-600 hover:underline font-semibold">Register on Fluid PB →</a>
+                    <a href="https://app.fluidpb.com/tournaments/baseline-winter-open" target="_blank" rel="noopener noreferrer" className="text-primary-600 hover:underline font-semibold">Register on Fluid PB →</a>
                   </p>
                 </div>
 
                 <div className="border border-gray-200 rounded-lg p-6 hover:border-primary-300 transition-colors">
-                  <span className="inline-block bg-purple-100 text-purple-800 text-xs font-semibold px-2 py-1 rounded mb-2">Feb 26–28</span>
+                  <span className="inline-block bg-pink-100 text-pink-800 text-xs font-semibold px-2 py-1 rounded mb-2">Jan 31</span>
+                  <h3 className="text-xl font-bold text-gray-900">National Art Day Tournament</h3>
+                  <p className="text-gray-600 mt-1"><strong>Sunday, January 31, 2027</strong> · <Link href="/courts/apex-pickleball-clubs-cedar-park" className="hover:underline">Apex Pickleball Clubs, Cedar Park</Link></p>
+                  <p className="text-gray-700 mt-3">
+                    Mixed doubles by combined DUPR (6.0 and 7.0 caps) on Apex&apos;s main indoor courts by the stadium seating, with 7.5 men&apos;s and women&apos;s brackets also named in the event title. Wear an artsy shirt if you like: there&apos;s a prize for the best matching team outfits. Entry is $58 per player and $35 for each extra bracket. Registration closes January 29, and there are no refunds after December 31.
+                  </p>
+                  <p className="mt-3">
+                    <a href="https://app.fluidpb.com/tournaments/national-art-day-pickleball-tournament-6-0-7-0-mixed-and-7-5-men-s-7-5-woman-s" target="_blank" rel="noopener noreferrer" className="text-primary-600 hover:underline font-semibold">Register on Fluid PB →</a>
+                  </p>
+                </div>
+
+                <div className="border border-gray-200 rounded-lg p-6 hover:border-primary-300 transition-colors">
+                  <span className="inline-block bg-purple-100 text-purple-800 text-xs font-semibold px-2 py-1 rounded mb-2">Feb 5–7</span>
                   <h3 className="text-xl font-bold text-gray-900">002 Farewell Tournament</h3>
-                  <p className="text-gray-600 mt-1"><strong>Friday–Sunday, February 26–28, 2027</strong> · <Link href="/courts/picklr-austin-west" className="hover:underline">The Picklr Austin West, 8201 N FM 620</Link></p>
+                  <p className="text-gray-600 mt-1"><strong>Friday–Sunday, February 5–7, 2027</strong> · <Link href="/courts/picklr-austin-west" className="hover:underline">The Picklr Austin West, 8201 N FM 620</Link></p>
                   <p className="text-gray-700 mt-3">
-                    The last tournament from 002, which has run Austin events since 2020. Friday is men&apos;s and women&apos;s doubles for 50+ and 60+, Saturday is men&apos;s and women&apos;s doubles for 35+ and open age, and Sunday is mixed doubles. Cash payouts in every division once enough teams register. Entry is $65 through December 31, $75 in January and $85 in February ($80–$95 for 5.0+).
+                    The last tournament from 002, which has run Austin events since 2020. The organizers moved it up from late February, so check the dates if you saved the old ones. Friday is men&apos;s and women&apos;s doubles for 50+ and 60+, Saturday is men&apos;s and women&apos;s doubles for 35+ and open age, and Sunday is mixed doubles. Every division pays cash once four teams register. Entry is $65 through December 31, $75 through January 20 and $85 through February 3 ($80–$95 for 5.0+), plus $35 for each extra bracket.
                   </p>
                   <p className="mt-3">
                     <a href="https://app.fluidpb.com/tournaments/002-farewell" target="_blank" rel="noopener noreferrer" className="text-primary-600 hover:underline font-semibold">Register on Fluid PB →</a>
+                  </p>
+                </div>
+
+                <div className="border border-gray-200 rounded-lg p-6 hover:border-primary-300 transition-colors">
+                  <span className="inline-block bg-red-100 text-red-800 text-xs font-semibold px-2 py-1 rounded mb-2">Feb 13</span>
+                  <h3 className="text-xl font-bold text-gray-900">Sweetheart Couples Round Robin</h3>
+                  <p className="text-gray-600 mt-1"><strong>Saturday, February 13, 2027, 9 a.m.–noon</strong> · PickleTex, 6827 W State Hwy 29, Georgetown</p>
+                  <p className="text-gray-700 mt-3">
+                    A Valentine&apos;s weekend mixed doubles round robin. You sign up as a pair, partner or friend, and play other teams in your division: beginner (2.5–2.99), intermediate (3.0–3.5) or upper intermediate/advanced (3.5–4.25). The registration page lists $30 per player, while PickleTex&apos;s flyer says $25 per couple for members and $30 for non-members, so ask PickleTex if the price matters to you. Registration closes February 11.
+                  </p>
+                  <p className="mt-3">
+                    <a href="https://app.fluidpb.com/tournaments/sweetheart-couples-round-robing" target="_blank" rel="noopener noreferrer" className="text-primary-600 hover:underline font-semibold">Register on Fluid PB →</a>
+                  </p>
+                </div>
+
+                <div className="border border-gray-200 rounded-lg p-6 hover:border-primary-300 transition-colors">
+                  <span className="inline-block bg-amber-100 text-amber-800 text-xs font-semibold px-2 py-1 rounded mb-2">Feb 26–28</span>
+                  <h3 className="text-xl font-bold text-gray-900">Cupids Crush Pickleball Tournament</h3>
+                  <p className="text-gray-600 mt-1"><strong>Friday–Sunday, February 26–28, 2027</strong> · <Link href="/courts/racfit-buda" className="hover:underline">RacFit, Buda</Link></p>
+                  <p className="text-gray-700 mt-3">
+                    Singles on Friday, men&apos;s, women&apos;s and open doubles on Saturday, and mixed doubles on Sunday, with age brackets inside each skill level. Skill is self-rated. Entry is $40 early, $45 from January 1 and $50 at the final deadline. Registration closes February 21.
+                  </p>
+                  <p className="mt-3">
+                    <a href="https://pickleballtournaments.com/tournaments/cupids-crush-pickleball-tournament-1" target="_blank" rel="noopener noreferrer" className="text-primary-600 hover:underline font-semibold">Register on PickleballTournaments.com →</a>
                   </p>
                 </div>
 
@@ -169,9 +206,9 @@ export default function EventsPage() {
                 <div className="border border-gray-200 rounded-lg p-6 hover:border-primary-300 transition-colors">
                   <span className="inline-block bg-primary-100 text-primary-800 text-xs font-semibold px-2 py-1 rounded mb-2">APA Tour</span>
                   <h3 className="text-xl font-bold text-gray-900">APA Tournaments at Austin Pickle Ranch</h3>
-                  <p className="text-gray-600 mt-1"><strong>2026 dates: Austin Gold Cup May 2–3 · Austin Open September 19–20</strong> · Austin Pickle Ranch</p>
+                  <p className="text-gray-600 mt-1"><strong>Next: Austin Amateur Open, January 23–24, 2027</strong> · Austin Pickle Ranch</p>
                   <p className="text-gray-700 mt-3">
-                    The Amateur Pickleball Association, the largest amateur tour in the country, held two events at Austin Pickle Ranch this year. Both are done; watch the APA site for 2027 dates.
+                    The Amateur Pickleball Association, the largest amateur tour in the country, held the Austin Gold Cup and the Austin Open at Austin Pickle Ranch in 2026. Its first Austin event of 2027 is the Amateur Open in January, listed above; watch the APA site for later dates.
                   </p>
                   <p className="mt-3">
                     <a href="https://apatournaments.com" target="_blank" rel="noopener noreferrer" className="text-primary-600 hover:underline font-semibold">APA Tournaments →</a>
