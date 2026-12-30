@@ -1,6 +1,7 @@
 import { Metadata } from 'next'
 import Link from 'next/link'
 import Script from 'next/script'
+import { courts } from '@/data/courts'
 
 export const metadata: Metadata = {
   title: 'Pickleball Rules Explained: What to Know Before Playing in Austin (2026)',
@@ -354,7 +355,7 @@ export default function RulesPage() {
                 <p className="mb-4">
                   Now that you know the rules, find somewhere to play. Our{' '}
                   <Link href="/courts" className="text-primary-600 hover:underline font-semibold">Austin court directory</Link> covers
-                  all 29 local courts with hours, surfaces, and open play info.
+                  all {courts.length} local courts with hours, surfaces, and open play info.
                 </p>
                 <p className="mb-4">
                   New to the game? Check out our{' '}

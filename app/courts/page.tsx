@@ -4,12 +4,12 @@ import { courts } from '@/data/courts'
 import CourtsFilter from '@/components/CourtsFilter'
 
 export const metadata: Metadata = {
-  title: 'Pickleball Courts in Austin, TX — 29 Indoor & Outdoor Courts Near You',
-  description: 'Find pickleball courts near you in Austin, TX. Browse 29 indoor and outdoor courts with hours, pricing, amenities, and directions — free courts, rec centers, and dedicated facilities.',
+  title: `Pickleball Courts in Austin, TX — ${courts.length} Indoor & Outdoor Courts Near You`,
+  description: `Find pickleball courts near you in Austin, TX. Browse ${courts.length} indoor and outdoor courts with hours, pricing, amenities, and directions — free courts, rec centers, and dedicated facilities.`,
   keywords: ['pickleball courts near me', 'austin pickleball courts', 'pickleball courts austin tx', 'indoor pickleball austin', 'outdoor pickleball austin', 'free pickleball courts austin'],
   openGraph: {
-    title: 'Pickleball Courts in Austin, TX — 29 Courts Near You | Pickleball ATX',
-    description: 'Find pickleball courts near you in Austin. 29 indoor and outdoor courts with hours, pricing, and directions.',
+    title: `Pickleball Courts in Austin, TX — ${courts.length} Courts Near You | Pickleball ATX`,
+    description: `Find pickleball courts near you in Austin. ${courts.length} indoor and outdoor courts with hours, pricing, and directions.`,
     url: 'https://pickleballatx.org/courts',
   },
   alternates: {

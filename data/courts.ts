@@ -1405,7 +1405,59 @@ export const courts: Court[] = [
     longDescription: [
       'The Picklr Austin West is part of a national chain of indoor pickleball clubs, in a retail center on North FM 620 in northwest Austin. It has 11 dedicated courts built for pickleball, with an outdoor-style court surface and custom sound baffling, so it is noticeably quieter than playing in a gym or warehouse.',
       'Access runs through The Picklr app, where you book courts, open play, leagues and clinics. Memberships start at $99 a month, and the Unlimited tier works at every Picklr location in the country, which matters if you travel. If you don\'t want a membership, you can book a single court session instead.',
-      'The club is open every day from 6 AM to 11 PM, so early-morning and late-evening play are both realistic. A second Austin location, The Picklr Oak Hill on Highway 71, has been announced; we\'ll add it once it is open.',
+      'The club is open every day from 6 AM to 11 PM, so early-morning and late-evening play are both realistic. The Picklr also has a second Austin club, The Picklr Oak Hill on Highway 71 in southwest Austin, and the Unlimited membership works at both.',
+    ],
+    featured: false
+  },
+  // Added 30 Dec 2026. Facts checked against The Picklr's own Oak Hill page on 30 Dec 2026
+  // (courts, pricing, booking, Pickleball 101, amenities). That page sends visitors to the club's
+  // Google listing for hours, so hours and parking come from there. The club page shows "8 courts"
+  // in its text and one image caption says 10; we use 8, which local press also reported.
+  // Main image is a placeholder card made for this site, not a stock photo.
+  {
+    id: '36',
+    name: 'The Picklr Oak Hill',
+    slug: 'picklr-oak-hill',
+    address: '7101 State Hwy 71, Suite D1',
+    city: 'Austin',
+    state: 'TX',
+    zipCode: '78735',
+    latitude: 30.2351,
+    longitude: -97.8785,
+    phone: '(737) 374-8995',
+    website: 'https://thepicklr.com/location/oakhill/',
+    email: 'austinoakhill.tx@thepicklrfranchise.com',
+    mainImage: '/images/courts/picklr-oak-hill-main.jpg',
+    images: [],
+    description: 'Indoor pickleball club on Highway 71 in Oak Hill with 8 dedicated courts, sound baffling and a free Pickleball 101 class for beginners. Open daily 6 AM to 11 PM; book through the Picklr app.',
+    amenities: ['8 Indoor Courts', 'Sound Baffling', 'Pro Shop', 'Locker Rooms', 'Leagues', 'Clinics'],
+    courtType: 'indoor',
+    numberOfCourts: 8,
+    isFree: false,
+    pricing: {
+      details: 'Memberships or single-session court bookings through The Picklr app. A 3% surcharge applies to credit card payments.',
+      rates: ['Memberships starting at $99/month', 'Unlimited Adult: $149/month, works at Picklr clubs nationwide', 'Unlimited Junior (ages 5-17): $79/month', 'Single court sessions bookable in the app without a membership'],
+    },
+    reservationRequired: true,
+    reservationInfo: 'Book courts, open play, leagues and clinics through The Picklr app. You can book a single court session without a membership, and walk-in open play is offered.',
+    hours: {
+      monday: '6:00 AM - 11:00 PM',
+      tuesday: '6:00 AM - 11:00 PM',
+      wednesday: '6:00 AM - 11:00 PM',
+      thursday: '6:00 AM - 11:00 PM',
+      friday: '6:00 AM - 11:00 PM',
+      saturday: '6:00 AM - 11:00 PM',
+      sunday: '6:00 AM - 11:00 PM',
+      notes: 'Hours are from the club\'s Google listing, which The Picklr\'s own page links to.',
+    },
+    features: ['Indoor', 'Open Play', 'Leagues', 'Clinics', 'Beginner Class', 'Nationwide Membership'],
+    accessibility: ['Wheelchair-accessible entrance', 'Accessible parking'],
+    parking: 'Free on-site parking',
+    customDescription: 'The Picklr Oak Hill on Highway 71 in southwest Austin: 8 indoor pickleball courts, open daily 6 AM to 11 PM. Memberships from $99/month, single court sessions in the app, and a free Pickleball 101 class.',
+    longDescription: [
+      'The Picklr Oak Hill sits on Highway 71 near the Y in Oak Hill, where 71 and US 290 split. It has 8 dedicated indoor courts with an outdoor-style surface, custom sound baffling and lighting set up for pickleball, along with a pro shop and locker rooms. It is the only private indoor club in our directory south of the river; on this side of town, the city\'s Dittmar and South Austin rec centers are the other indoor choices.',
+      'Everything runs through The Picklr app: court bookings, open play, leagues and clinics. You can book a single court session without joining. The $99-a-month Play membership covers open play and socials at this club and halves the price of court bookings and leagues. Unlimited Adult, at $149 a month, adds unlimited court bookings and works at every Picklr club in the country, including The Picklr Austin West on FM 620. Expect a 3% surcharge if you pay by credit card.',
+      'New players can start with Pickleball 101, a free class that needs no experience and no paddle of your own. The club\'s Google listing shows it open every day from 6 AM to 11 PM, with free parking on site.',
     ],
     featured: false
   }

@@ -18,6 +18,9 @@ const COURT_UPDATED: Record<string, string> = Object.fromEntries(
     'gus-garcia-rec', 'northwest-rec', 'mary-moore-searight',
   ].map((slug) => [slug, '2026-11-13'])
 )
+// Dec 30, 2026: The Picklr Oak Hill added; Austin West now mentions it.
+COURT_UPDATED['picklr-oak-hill'] = '2026-12-30'
+COURT_UPDATED['picklr-austin-west'] = '2026-12-30'
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const baseUrl = 'https://pickleballatx.org'
@@ -32,7 +35,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     },
     {
       url: `${baseUrl}/courts`,
-      lastModified: new Date('2026-09-15'),
+      lastModified: new Date('2026-12-30'),
       changeFrequency: 'daily' as const,
       priority: 0.9,
     },
@@ -50,7 +53,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     },
     {
       url: `${baseUrl}/courts/indoor`,
-      lastModified: new Date('2026-11-13'),
+      lastModified: new Date('2026-12-30'),
       changeFrequency: 'daily' as const,
       priority: 0.8,
     },
