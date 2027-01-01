@@ -33,7 +33,6 @@ const picks = [
     label: 'Best Overall Beginner Paddle',
     name: 'ONIX Graphite Z5 Pickleball Paddle',
     asin: 'B07WWJBWVP', // Mod Black; the Blue B005BSW2UW was down to "Only 1 left" (Oct 2026)
-    price: '~$60–80',
     rating: 4.5,
     image: 'https://m.media-amazon.com/images/I/81-pzJV3bYS._AC_SX679_.jpg',
     why: 'The Z5 has been a top-selling beginner paddle for years for good reason. The graphite face gives you a solid pop without being overwhelming, and the price makes it easy to commit before you know exactly what you like. Plenty of Austin open-play regulars started on this paddle.',
@@ -47,7 +46,6 @@ const picks = [
     // Replaced the Tempest Wave Pro (Oct 2026): ASIN B0D1YMMN2P now resolves to the $150 TKO-C.
     name: 'Selkirk SLK Evo Control Pickleball Paddle',
     asin: 'B0CXBL9CZF',
-    price: '~$75–90',
     rating: 4.5,
     image: 'https://m.media-amazon.com/images/I/71QRGGYuJAL._AC_SX679_.jpg',
     why: 'If you\'ve played a few times and want a step up without spending $150+, the SLK Evo Control is a strong next paddle from one of the sport\'s best-known brands. The thick 16mm polymer core and carbon fiber face give you a soft, controlled feel and help with spin, which matters most when you\'re learning to dink and reset at the kitchen.',
@@ -60,7 +58,6 @@ const picks = [
     label: 'Best Beginner Ball (Outdoor)',
     name: 'Franklin X-40 Performance Pickleball Balls (12-Pack)',
     asin: 'B074P8MZW9',
-    price: '~$25–35',
     rating: 4.5,
     image: 'https://m.media-amazon.com/images/I/71ttt0pVlCL._AC_SX679_.jpg',
     why: 'The Franklin X-40 is the most popular ball at Austin\'s outdoor courts and is used in many local tournaments. Buying a 12-pack is practical — outdoor balls wear faster on rough court surfaces. USAPA approved.',
@@ -73,7 +70,6 @@ const picks = [
     label: 'Best Court Shoes for Beginners',
     name: 'ASICS Gel-Rocket 10 Volleyball Shoes',
     asin: 'B08VS7473J',
-    price: '~$55–70',
     rating: 4.6,
     image: 'https://m.media-amazon.com/images/I/51On8-rbGBL._AC_SY695_.jpg',
     why: 'Running shoes are the #1 injury risk for new pickleball players. Court shoes like the Gel-Rocket give you the lateral support and non-marking sole you need. The ASICS is one of the best value options and works on both indoor and outdoor courts.',
@@ -87,7 +83,6 @@ const picks = [
     // Replaced the Onix bag B0778VJXRX (Oct 2026): down to "Only 1 left".
     name: 'Selkirk Pickleball Backpack',
     asin: 'B0CGYXLSX7',
-    price: '~$45–55',
     rating: 4.3,
     image: 'https://m.media-amazon.com/images/I/815c4u3XyGL._AC_SX679_.jpg',
     why: 'You don\'t need a $100 bag when you\'re starting out. Selkirk\'s compact backpack holds up to six paddles, with a padded front pocket for balls and keys and a laptop sleeve if you\'re coming straight from work. It does the job without the bulk of a full tournament bag.',
@@ -229,7 +224,6 @@ export default function BeginnerGearPage() {
                           ))}
                         </div>
                         <span className="text-gray-600 text-sm">{pick.rating}/5</span>
-                        <span className="text-primary-600 font-semibold">{pick.price}</span>
                       </div>
                       <p className="text-gray-700 mb-4">{pick.why}</p>
                       <div className="grid grid-cols-2 gap-4 mb-4 text-sm">
@@ -274,7 +268,7 @@ export default function BeginnerGearPage() {
 
             <h2 className="text-3xl font-bold text-gray-900 mt-10 mb-4">What About Sets and Bundles?</h2>
             <p>
-              Amazon is full of "complete pickleball starter sets" in the $30–$50 range. These usually include 2 paddles, 4 balls, and a bag. They work fine for your first time playing in a backyard or driveway, but they're not what you'd want at a real court.
+              Amazon is full of inexpensive "complete pickleball starter sets." These usually include 2 paddles, 4 balls, and a bag. They work fine for your first time playing in a backyard or driveway, but they're not what you'd want at a real court.
             </p>
             <p>
               The paddles in these sets are typically heavy wood or low-grade composite that doesn't give you accurate feedback on how a real paddle feels. Once you get serious, you'll end up buying a real paddle anyway. Better to skip straight to a real beginner paddle from the list above.
@@ -290,24 +284,20 @@ export default function BeginnerGearPage() {
                   <tr className="bg-gray-50">
                     <th className="border border-gray-200 px-4 py-2 text-left">Level</th>
                     <th className="border border-gray-200 px-4 py-2 text-left">Recommended Paddle</th>
-                    <th className="border border-gray-200 px-4 py-2 text-left">Budget</th>
                   </tr>
                 </thead>
                 <tbody>
                   <tr>
                     <td className="border border-gray-200 px-4 py-2">Complete beginner (first time)</td>
                     <td className="border border-gray-200 px-4 py-2">ONIX Graphite Z5</td>
-                    <td className="border border-gray-200 px-4 py-2">$60–80</td>
                   </tr>
                   <tr className="bg-gray-50">
                     <td className="border border-gray-200 px-4 py-2">Casual player (1–3 months in)</td>
                     <td className="border border-gray-200 px-4 py-2">Selkirk SLK Evo Control</td>
-                    <td className="border border-gray-200 px-4 py-2">$75–90</td>
                   </tr>
                   <tr>
                     <td className="border border-gray-200 px-4 py-2">Getting serious (3–6 months)</td>
                     <td className="border border-gray-200 px-4 py-2">JOOLA Ben Johns Hyperion or Selkirk</td>
-                    <td className="border border-gray-200 px-4 py-2">$100–160</td>
                   </tr>
                 </tbody>
               </table>
